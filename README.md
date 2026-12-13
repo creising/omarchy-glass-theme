@@ -13,3 +13,7 @@ omarchy theme install https://github.com/creising/omarchy-glass-theme
 ## Backgrounds
 
 Three wallpapers at 2560x1440, generated with AI.
+
+## License
+
+[MIT](LICENSE)
